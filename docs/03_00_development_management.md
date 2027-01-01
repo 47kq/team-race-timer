@@ -2,7 +2,7 @@
 
 2027年1月1日 確定版 ｜ [リポジトリ](https://github.com/47kq/team-race-timer) ｜ [Team Race Timer](https://github.com/users/47kq/projects/1)
 
-企画・要件定義・開発管理方針は確定済み。機能の仕様と受入基準は requirements.md を参照する。認証を含まないMVPの公開はデモ用途に限る。
+企画・要件定義・開発管理方針は確定済み。機能の仕様と受入基準は[要件定義書](./02_requirements.md)を参照する。認証を含まないMVPの公開はデモ用途に限る。
 
 ## ① 開発手法
 
@@ -104,10 +104,3 @@ Vitest、pytest、Swagger UI、Playwright、GitHub Actionsを段階的に導入�
 - パスワードやAPIキーなどの機密情報を入力しない。
 - 自分で説明・修正できる状態を目指し、就活ではAIの利用内容を正直に伝える。
 
-## 次のチャットへの引き継ぎ
-
-「03_01_開発環境構築」でM1・EP01を開始する。[Issue #1](https://github.com/47kq/team-race-timer/issues/1) は作成済み。最後の画面ではProjectsのStatusがNo statusだったため、未設定ならTodo、着手時にIn Progressへ変更する。
-
-まずWindows上のWSL（Ubuntu）とVS Codeの接続、Git、Node.js・npm、Python・pipを確認する。不足分を導入してバージョンと動作確認結果をIssueに残す。
-
-後続タスク案はリポジトリのクローン、ディレクトリ構成、.gitignore、React・Vite、FastAPI、PostgreSQL、動作確認、構築手順の文書化。Issueの一括登録方法は未決定。
