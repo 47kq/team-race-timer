@@ -9,7 +9,7 @@ __pycache__/
 *.pyc
 .pytest_cache/
 
-#Environment variables
+# Environment variables
 .env
 .env.*
 !.env.example
