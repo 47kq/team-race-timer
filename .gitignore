@@ -1,0 +1,15 @@
+# Frontend
+node_modules/
+dist/
+.vite/
+
+# Backend
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example
